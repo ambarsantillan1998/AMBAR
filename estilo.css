@@ -1,0 +1,131 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", serif;
+}
+
+/* ===== BODY ===== */
+body {
+    min-height: 100vh;
+    background: #f4f4f4;
+}
+
+/* ===== ENCABEZADO ===== */
+.encabezado {
+    background: white;
+    padding: 18px 20px;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+}
+
+.info-central h1 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.info-central h2 {
+    font-size: 16px;
+    margin-top: 4px;
+}
+
+.info-central h3 {
+    font-size: 15px;
+    margin-top: 4px;
+    font-weight: normal;
+}
+
+/* DATOS */
+.datos {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-size: 14px;
+    flex-wrap: wrap;
+}
+
+.datos p {
+    border-bottom: 1px solid black;
+    padding-bottom: 2px;
+}
+
+/* ===== CONTENEDOR (ADAPTABLE) ===== */
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    grid-auto-rows: 180px;
+    gap: 10px;
+    padding: 10px;
+}
+
+/* ===== CUADROS ===== */
+.cuadro {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cuadro:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+/* LINK CLICKEABLE */
+.cuadro a {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+}
+
+/* IMAGEN */
+.icono {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* TEXTO HOVER */
+.cuadro::after {
+    content: "Click para abrir";
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255,255,255,0.9);
+    padding: 4px 12px;
+    font-size: 12px;
+    border-radius: 14px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: 3;
+}
+
+.cuadro:hover::after {
+    opacity: 1;
+}
+
+/* ===== COLORES DE RESPALDO ===== */
+.c1 { background: #9fa8ff; }
+.c2 { background: #f2b179; }
+.c3 { background: #d89cf6; }
+.c4 { background: #8e8e8e; }
+.c5 { background: #a5d6a7; }
+.c6 { background: #81d4fa; }
+.c7 { background: #ffab91; }
+.c8 { background: #ce93d8; }
+.c9 { background: #fff59d; }
+.c10 { background: #b0bec5; }
+.c11 { background: #5654d4; }
+
+/* ===== EFECTO ZOOM (PRO) ===== */
+.cuadro img {
+    transition: transform 0.4s ease;
+}
+
+.cuadro:hover img {
+    transform: scale(1.1);
+}

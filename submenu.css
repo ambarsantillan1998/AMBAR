@@ -1,0 +1,122 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", serif;
+}
+
+/* ===== BODY BASE ===== */
+body {
+    min-height: 100vh;
+    background-color: #f4f4f4;
+}
+
+/* ===== FONDOS EN TODO EL BODY ===== */
+body.fondo-fundamentos {
+    background:
+        linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.20)),
+        url("https://i.ibb.co/67YqX8gc/fundamentos1.png") center center / cover no-repeat fixed;
+}
+
+body.fondo-ensayos {
+    background:
+        linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.20)),
+        url("https://i.ibb.co/99q3tFdP/ensayos1.png") center center / cover no-repeat fixed;
+}
+
+body.fondo-individual {
+    background:
+        linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.20)),
+        url("https://i.ibb.co/Y7pBK8bx/individual1.pngRecursos1/individual1.png") center center / cover no-repeat fixed;
+}
+
+body.fondo-grupal {
+    background:
+        linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.20)),
+        url("https://i.ibb.co/35RHnW6F/grupal1.png") center center / cover no-repeat fixed;
+}
+
+body.fondo-mapas {
+    background:
+        linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.20)),
+        url("https://i.ibb.co/67y8j5kB/mapas1.png") center center / cover no-repeat fixed;
+}
+
+body.fondo-laboratorios {
+    background:
+        linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.20)),
+        url("https://i.ibb.co/mVtfYR7c/laboratorios1.png") center center / cover no-repeat fixed;
+}
+
+body.fondo-evaluaciones {
+    background:
+        linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.20)),
+        url("https://i.ibb.co/N6xk4cqg/evaluaciones1.png") center center / cover no-repeat fixed;
+}
+
+/* ===== ENCABEZADO ===== */
+.encabezado-sub {
+    min-height: 180px;
+    padding: 40px 20px 20px 20px;
+    text-align: center;
+    color: white;
+}
+
+/* TEXTO */
+.encabezado-sub h1 {
+    font-size: 34px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.35);
+}
+
+/* BOTÓN VOLVER */
+.boton-volver {
+    display: inline-block;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.85);
+    color: black;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.boton-volver:hover {
+    background: rgba(255, 255, 255, 1);
+}
+
+/* ===== CONTENEDOR ===== */
+.submenu-contenedor {
+    width: 85%;
+    max-width: 900px;
+    margin: 20px auto 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* ===== BOTONES TRANSLÚCIDOS ===== */
+.item-submenu {
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 18px 22px;
+    border-radius: 16px;
+    border-left: 8px solid rgba(108, 140, 255, 0.9);
+
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.20);
+    transition: all 0.3s ease;
+}
+
+.item-submenu:hover {
+    transform: translateX(8px) scale(1.02);
+    background: rgba(255, 255, 255, 0.60);
+}
